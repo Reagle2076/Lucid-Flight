@@ -12,7 +12,7 @@ power-up to build their run.
 
 I was one of the team's three programmers. My work:
 
-- **Enemy AI**: melee and ranged enemies, aggro, attacks and enemy projectiles
+- **Enemy AI**: the shared enemy controller (health, aggro, damage, respawn) and the melee enemy
 - **Bosses**: the bird boss (boss trigger, raising the platform, chase-and-charge attacks), and the first boss together with the programming team
 - **Power-up system UI**: pick-one-of-three panel when an area is cleared, pausing the game until the player chooses
 - **Level systems**: doors between levels, heart pickups, moving and cloud platforms, checkpoints
