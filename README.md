@@ -1,5 +1,7 @@
 <p align="center"><img src="docs/images/title.png" alt="Lucid Flight" width="520"></p>
 
+<p align="center"><b>▶ <a href="https://youtu.be/yJJBldHnrrw">Watch the gameplay trailer (46 s)</a></b></p>
+
 A 2D side-scrolling roguelite made in **Unity** by **Team Balanced**, a 6-person
 student team at **Drexel University** (GMAP 377, Game Development Workshop I, Fall 2020).
 
